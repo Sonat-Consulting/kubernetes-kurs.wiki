@@ -21,8 +21,8 @@ kubectl port-forward cheatsheet 5000:80
 ```
 Dette vil kjøre opp port-forwardingen i forgrunnen og vil se slik ut
 
-![port](./oppgave1/01_pods.png)
+![port](./oppgave1/02_port.png)
 
 Åpne localhost:5000 i nettleseren din
 
-TODO: PUTT BILDE av nettleseren her
+![web](./oppgave1/03_web.png)
