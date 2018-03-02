@@ -1,6 +1,11 @@
-# 2. Deployment
+# Deployment
 En deployment håndterer et sett med pods og gjør det mulig å oppskalere/nedskalere en applikasjon. I denne oppgaven skal vi deploye samme applikasjon som i "oppgave1", men denne gangen på rett måte via en "Deployment"
 
+Før vi begynner må kan du slette podden fra forrige oppgave
+
+```
+kubectl delete pod cheatsheet
+```
 
 ## Oppgave 2a
 Deploye en deployment
