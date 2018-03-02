@@ -45,4 +45,4 @@ minikube service cheetsheet
 ```
 Dette vil åpne nettleseren din og vise cheatsheet applikasjonen på en ip addrese på minikube, som kan nåes fra utsiden av virtualbox.
 
-![minikube](./oppgave2/04_minikube.png)
+![minikube](./oppgave2/05_minikube.png)
