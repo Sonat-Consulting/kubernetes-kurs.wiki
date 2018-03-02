@@ -1,5 +1,5 @@
 # Deployment
-En deployment håndterer et sett med pods og gjør det mulig å oppskalere/nedskalere en applikasjon. I denne oppgaven skal vi deploye samme applikasjon som i "oppgave1", men denne gangen på rett måte via en "Deployment"
+En deployment håndterer et sett med pods og gjør det mulig å oppskalere/nedskalere en applikasjon. I denne oppgaven skal vi deploye samme applikasjon som i [Oppgave 1](./Oppgave-1), men denne gangen på rett måte via en "Deployment"
 
 Før vi begynner må kan du slette podden fra forrige oppgave
 
@@ -29,7 +29,7 @@ kubectl get deployments
 ![deployments](./oppgave2/03_deployments.png)
 
 ## Oppgave 2b 
- Denne gangen skal vi ikke kjøre port-forwarding som i "Oppgave 1". Her skal vi se på services og hvordan disse kan eksponeres via minikube.
+ Denne gangen skal vi ikke kjøre port-forwarding som i [Oppgave 1](./Oppgave-1). Her skal vi se på services og hvordan disse kan eksponeres via minikube.
 
 ### Liste ut services
 
@@ -46,3 +46,5 @@ minikube service cheetsheet
 Dette vil åpne nettleseren din og vise cheatsheet applikasjonen på en ip addrese på minikube, som kan nåes fra utsiden av virtualbox.
 
 ![minikube](./oppgave2/05_minikube.png)
+
+Du er nå ferdig  med oppgave 2
