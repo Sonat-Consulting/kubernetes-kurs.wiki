@@ -20,11 +20,12 @@ Når du kjører portfoward må du spesifisere hvilken pod du går mot og porter 
 ```
 kubectl port-forward cheatsheet 5000:80
 ```
-Dette vil kjøre opp port-forwardingen i forgrunnen og vil se slik ut
+
+**Dette vil kjøre opp port-forwardingen i forgrunnen og vil se slik ut**
 
 ![port](./oppgave1/02_port.png)
 
-Åpne localhost:5000 i nettleseren din
+**Åpne localhost:5000 i nettleseren din**
 
 ![web](./oppgave1/03_web.png)
 
