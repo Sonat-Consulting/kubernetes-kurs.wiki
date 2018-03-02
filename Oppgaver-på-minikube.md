@@ -1,1 +1,0 @@
-Her er lab for minikube
