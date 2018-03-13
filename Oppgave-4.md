@@ -9,8 +9,7 @@ I eksempelet under har jeg lagt aws.yml filen i katalogen **/Users/Modulus/.kube
 **Legge in miljøvariabel for context**
 Guide for å sette opp context finnes både til Mac og Windows under.
 
-* [Mac](./Context/Mac)
-* [Windows](./Context/win)
+[Contexts](./Context)
 
 ```
 kubectl config get-contexts 
