@@ -57,7 +57,7 @@ I denne delen skal du deploye cheatsheet applikasjonen på aws og kjøre port-fo
 TODO: bilder og text
 
 
-## Oppgave 4f - Deployment og skalering av guestbook
+## Oppgave 4f - Deployment av guestbook
 
 I denne delen av oppgaven, skal du deploye samme applikasjon som i forrige oppgave. Men vi har lagt på flere instillinger med tanke på cpu og minne begrensninger. Her i denne delen av oppgavene, er også alt av konfigurasjon lagt inn i en enkelt fil.
 

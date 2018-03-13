@@ -8,7 +8,7 @@ TODO: legg inn bilde av søk
 
 ![env](./context/win/1_env_menu.PNG)
 
-**2. Velg "New" i dialogen**
+**2. Velg "New" i dialogen for "System Variables"**
 
 ![new](./context/win/2_system.PNG)
 
