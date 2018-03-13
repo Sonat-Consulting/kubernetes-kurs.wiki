@@ -34,7 +34,7 @@ Her skal vi sette opp config for å logge på et cluster som kjører på AWS. I 
 **1. Editer profilen din**
 
 Åpne ~/.bash_profile eller ~/.zshrc (Lage filen dersom den ikke finnes)
-Legg inn som på bildet utnder:
+Legg inn som på bildet under:
 
 ![config](./context/mac/01_zsh_config.png)
 
