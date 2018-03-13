@@ -23,7 +23,7 @@ kubectl get svc -o wide
 
 TODO: lim inn service output
 
-![kibana](./04_kibana.png)
+![kibana](./oppgave5/04_kibana.png)
 
 
 ## Oppgave 5d - Deploye fluentd for logging
