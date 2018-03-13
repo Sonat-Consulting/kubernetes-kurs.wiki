@@ -19,7 +19,7 @@ kubectl apply -f minikube/03/backend.yml
 ![backend](./oppgave3/01_DeployBack.png)
 
 ## Oppgave 3b -  Liste ut pods
-TODO: mere utfyllende tekst
+Her skal du liste ut alle podder du har tilgjengelig på minikube.
 
 ```
 kubectl get pods
@@ -54,7 +54,7 @@ kubectl get services
 
 **2. Åpne frontend servicen via minikube**
 
-Når du skal åpne service frontend i nettleseren din, må du benytte deg av minikube. Dette må gjøres siden noden din kjører inne i en VM, og ip adressene som blir tildelt en service med ClusterIP/NodePort ikke kan nåes fra utsiden. I allefall ikke uten hjelp.
+Når du skal åpne service frontend i nettleseren din, må du benytte deg av minikube. 
 
 ```
 minikube service frontend
@@ -68,6 +68,9 @@ evt. kan du liste ut urlen slik
 minikube service frontend --url
 ```
 
+![url](./oppgave3/10_minikube-url.png)
+
+
 ![browser](./oppgave3/08_browser.png)
 
 
@@ -76,3 +79,4 @@ minikube service frontend --url
 
 ![messages](./oppgave3/09_Messages.png)
 
+Du er nå ferdig med Oppgave 3
