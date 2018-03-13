@@ -5,8 +5,7 @@ Introduksjon. Vi skal deploye en cheatsheet applikasjon denne finnes også her: 
 
 ## Context
 Context er config knyttet til ulike cluster. Oppsettet av dette er ulikt for mac/linux/windows. Oppsettet på en mac blir tilsvarende på en linux maskin.
-* [Context på mac](./Contexts/Mac)
-* [Context på windows](./Contexts/Win)
+* [Contexts](./Context)
 
 ## Minikube
 

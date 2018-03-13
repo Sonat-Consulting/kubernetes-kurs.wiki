@@ -25,7 +25,7 @@ kubectl get nodes
 
 ## Oppgave 4c - Namespaces
 
-Før du begynner å løse oppgaver her, må du opprette og aktivere et namespace
+Før du begynner å løse oppgaver her, **må** du opprette og aktivere et namespace
 
 **1. Opprette namespace**
 

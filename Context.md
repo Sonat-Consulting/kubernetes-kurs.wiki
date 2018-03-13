@@ -1,0 +1,60 @@
+## Context oppsett på Windows
+
+Her skal vi sette opp config for å logge på et cluster som kjører på AWS. I denne delen gjør vi det på en windows maskin. Dette gjøres **etter** installasjon av minikube og kubectl.
+
+**1. Åpne environment variables**
+
+TODO: legg inn bilde av søk
+
+![env](./context/win/1_env_menu.PNG)
+
+**2. Velg "New" i dialogen**
+
+![new](./context/win/2_system.PNG)
+
+**3. Legg in variabelen slik**
+
+*Det er viktig at config ligger **før** aws.yml!*
+
+![variable](./contexts/win/3_ubeconfig-win.PNG)
+
+**4. Liste ut contexter du har tilgjengelig**
+```
+kubectl config get-contexts
+```
+
+![contexts](./contexts/win/4_contexts.PNG)
+
+
+## Context opsett på Mac
+
+Her skal vi sette opp config for å logge på et cluster som kjører på AWS. I denne delen gjør vi det på en windows maskin. På en mac/linux maskin kan du legge variablene i ~/.bash_profile eller ~/.zshrc dersom du bruker zsh.
+
+**1. Editer profilen din**
+
+Åpne ~/.bash_profile eller ~/.zshrc (Lage filen dersom den ikke finnes)
+Legg inn som på bildet utnder:
+
+![config](./context/mac/01_zsh_config.png)
+
+
+**2. Source filen**
+Dersom du har en terminal åpen, skriver du
+
+```
+source ~/.bash_profile
+```
+
+Eller, dersom du bruker zsh
+
+```
+source ~/.zshrc
+```
+
+**3. Liste ut contexts**
+
+```
+kubectl config get-contexts
+```
+
+![context](context/mac/02_contexts.png)
