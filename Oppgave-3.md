@@ -13,13 +13,15 @@ Denne applikasjonen består av en enkel php-frontend og en redis backend. Vi ska
 
 ## Oppgave 3a - Deploye backend
 
+Filen som inneholder backend komponentene, vil rulle ut en deployment og en service som eksponerer backend poddene.
+
 ```
 kubectl apply -f minikube/03/backend.yml
 ```
 ![backend](./oppgave3/01_DeployBack.png)
 
 ## Oppgave 3b -  Liste ut pods
-Her skal du liste ut alle podder du har tilgjengelig på minikube.
+Her skal du liste ut alle podder du har tilgjengelig på minikube. Du vil se at du har en "redis-master" og et antall "redis-slave" podder.
 
 ```
 kubectl get pods
@@ -29,6 +31,8 @@ kubectl get pods
 
 ## Oppgave 3c Liste ut deployments
 
+Det ble også opprettet en deployment når du rullet ut backend. Disse kan du liste ut slik.
+
 ```
 kubectl get deployments
 ```
@@ -36,6 +40,8 @@ kubectl get deployments
 
 
 ## Oppgave 3d - Deploye frontend
+
+Frontend delen, har både en deployment og en service slik som backen. Poddene som blir oppretet av denne deploymenten, konsumerer backenden via servicen i steg 3a.
 
 ```
 kubectl apply -f minikube/03/frontend.yml
