@@ -6,9 +6,9 @@ I denne oppgaven skal vi deploye en gjestebok applikasjon på Minikube. Denne ap
 3. Frontend deployment
 4. Frontend service
 
-Denne applikasjonen består av en enkel php-frontend og en redis backend. 
+Denne applikasjonen består av en enkel php-frontend og en redis backend. Vi skal deploye denne applikasjonen i 2 deler.
 
-TODO: Legg inn bilde av applikasjonen her.
+![application](./oppgave3/08_browser.png)
 
 ## Oppgave 3a - Deploye backend
 
