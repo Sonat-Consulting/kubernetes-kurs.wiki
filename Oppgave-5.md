@@ -41,7 +41,8 @@ kubectl get pods
 ![kibana pods](./oppgave5/06_pods_kibana.png)
 
 **2. Velge en av kibana poddene og logge inn på denne**
-Logge på en av kibana instansene
+
+Logge på en av kibana instansene. Huske å benytte en av poddene fra forrige steg.
 
 ```
 kubectl exec -it kibana-86fff65cd-ccjsd bash
@@ -53,7 +54,7 @@ Så kan du kjøre helse sjekk på clusteret
 curl elasticsearch:9200/_cluster/health?pretty
 ```
 
-![kibana health](./07_kibana_cluster_health.png)
+![kibana health](./oppgave5/07_kibana_cluster_health.png)
 
 
 
@@ -90,7 +91,7 @@ Når fanen åpner seg, trykker du på "Index Patterns"
 
 **4. Trykk på "Index Patterns"**
 
-![kibana index patt](./oppgave5/09_index_pattern)
+![kibana index patt](./oppgave5/09_index_pattern.png)
 
 **5. Fyll ut "index pattern" som på bildet under**
 
