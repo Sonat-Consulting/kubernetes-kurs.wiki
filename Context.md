@@ -18,7 +18,8 @@ TODO: legg inn bilde av søk
 
 ![variable](./context/win/3_kubeubeconfig-win.PNG)
 
-**4. Liste ut contexter du har tilgjengelig**
+**4. Liste ut det du har tilgjengelig**
+
 ```
 kubectl config get-contexts
 ```
@@ -39,7 +40,8 @@ Legg inn som på bildet utnder:
 
 
 **2. Source filen**
-Dersom du har en terminal åpen, skriver du
+
+*Dersom du har en terminal åpen, skriver du*, dersom du ikke har en terminal åpen, hopp over dette steget.
 
 ```
 source ~/.bash_profile
