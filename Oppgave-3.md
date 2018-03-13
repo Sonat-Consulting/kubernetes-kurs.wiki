@@ -68,7 +68,7 @@ evt. kan du liste ut urlen slik
 minikube service frontend --url
 ```
 
-![url](./oppgave3/10_minikube-url.png)
+![url](./oppgave3/10_minikube_url.png)
 
 
 ![browser](./oppgave3/08_browser.png)
