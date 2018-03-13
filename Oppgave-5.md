@@ -91,3 +91,26 @@ Når fanen åpner seg, trykker du på "Index Patterns"
 **4. Trykk på "Index Patterns"**
 
 ![kibana index patt](./oppgave5/09_index_pattern)
+
+**5. Fyll ut "index pattern" som på bildet under**
+
+![kibana index pattern done](./oppgave5/10_kibana_index_pattern_done.png)
+
+Velg så "Time filter" som følger:
+
+![Time filter](./oppgave5/11_kibana_time_filter.png)
+
+Dette vil resultere i en oppsummeringsside som ser slik ut:
+
+![done well almost](./oppgave5/12_kibana_done.png)
+
+**6. Åpne kibana "Discover" og lek deg litt rundt**
+
+![log1](./oppgave5/13_log1.png)
+
+![log2](./oppgave5/14_log_2.png)
+
+
+*Da er du helt ferdig med alle oppgavene*
+
+*Se i cloud/extra om du har lyst å leke med en annen applikasjon*
