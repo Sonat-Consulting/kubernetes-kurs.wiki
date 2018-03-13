@@ -29,3 +29,4 @@ kubectl port-forward cheatsheet 5000:80
 
 ![web](./oppgave1/03_web.png)
 
+Du er ferdig med Oppgave 1

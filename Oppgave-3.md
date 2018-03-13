@@ -41,3 +41,38 @@ kubectl get deployments
 kubectl apply -f minikube/03/frontend.yml
 ```
 ![frontend](./oppgave3/02_DeployFront.png)
+
+## Oppgave 3e - Åpne applikasjonen
+Nå skal du åpne applikasjonen og registrere data i denne.
+
+**1. Liste ut services**
+
+```
+kubectl get services
+```
+![svc](./oppgave3/06_services.png)
+
+**2. Åpne frontend servicen via minikube**
+
+Når du skal åpne service frontend i nettleseren din, må du benytte deg av minikube. Dette må gjøres siden noden din kjører inne i en VM, og ip adressene som blir tildelt en service med ClusterIP/NodePort ikke kan nåes fra utsiden. I allefall ikke uten hjelp.
+
+```
+minikube service frontend
+```
+
+![service mini](./oppgave3/07_minikube.png)
+
+evt. kan du liste ut urlen slik
+
+```
+minikube service frontend --url
+```
+
+![browser](./opppgave3/08_browser.png)
+
+
+
+**3. Registrer noen meldinger i applikasjonen**
+
+![messages](./oppgave3/09_Messages.png)
+
