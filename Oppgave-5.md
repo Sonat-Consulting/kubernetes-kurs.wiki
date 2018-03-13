@@ -27,13 +27,13 @@ kubectl get svc kibana -o wide
 ![service kibana](./oppgave5/03_kibana_service.png)
 
 
-**2. Kopier dns navnet og lim dette inn i nettleseren din **
+**2. Kopier dns navnet og lim dette inn i nettleseren din**
 
 ![kibana](./oppgave5/04_kibana.png)
 
 ## Oppgave 5d - Sjekke tilstand på cluster
 
-**1. Liste ut podder **
+**1. Liste ut pods**
 
 ```
 kubectl get pods
