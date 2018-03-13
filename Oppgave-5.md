@@ -3,7 +3,17 @@ I denne delen skal vi sette opp elasticsearch med kibana for logging. Vi skal og
 
 ## Oppgave 5a - Editere elk.yml
 
+I dette steget skal du editere cloud/02/elk.yml filen. Bla deg ned til StatefulSet definisjonen for elasticsearch, her må du bytte ut alle [dittnamespace] med det du valgte i [Oppgave 4](./Oppgave-4). 
 
+```
+value: "elasticsearch-0.elasticsearch.[dittnamespace].svc.cluster.local,elasticsearch-1.elasticsearch.[dittnamespace].svc.cluster.local,elasticsearch-2.elasticsearch.[dittnamespace].svc.cluster.local"
+```
+
+*Byttes da til (husk dette er et eksempel, bytt ut "john" med ditt namespace navn):*
+
+```
+value: "elasticsearch-0.elasticsearch.john.svc.cluster.local,elasticsearch-1.elasticsearch.john.svc.cluster.local,elasticsearch-2.elasticsearch.john.svc.cluster.local"
+```
 
 ![elk_config](./oppgave5/01_es_config.png)
 
@@ -17,7 +27,7 @@ kubectl apply -f cloud/02/elk.yml
 ![elk_apply](./oppgave5/02_elk_apply.png)
 
 ## Oppgave 5c - Liste services
-Se etter kibana, denne servicen skal ha fått en lang public dns fra route53 på aws. Kopier denne ut og lim den inn i nettlesren din
+Se etter kibana, denne servicen skal ha fått en lang public dns fra route53 på aws. Kopier denne ut og lim den inn i nettleseren din
 
 **1. Liste ut services med navn kibana**
 ```
