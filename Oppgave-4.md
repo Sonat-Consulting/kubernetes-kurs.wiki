@@ -95,7 +95,7 @@ Denne skal nå se slik ut:
 **Skalere opp backend**
 Scroll til du finner deployment for "redis-slave". Endre replicas fra 1 til 3
 
-![before scale back](./oppgave4/12_redis_save_before_scaling.png)
+![before scale back](./oppgave4/12_redis_slave_before_scaling.png)
 
 Denne skal nå se slik ut:
 
