@@ -1,10 +1,5 @@
 I denne delen skal vi sette opp elasticsearch med kibana for logging. Vi skal også sette opp flutend som et daemonSet som plukker opp logger til alle containere og sender dem til elasticsearch clusteret vi skal sette opp. Vi gjenbruker applikasjonen vi deployet i [Oppgave 4](./Oppgave-4)
 
-TODO: Legg inn editering av elk.yml
-
-elasticsearch-0.elasticsearch.john.svc.cluster.local
-
-podname.statefulsetname.namespacename.svc.cluster.local
 
 ## Oppgave 5a - Editere elk.yml
 
@@ -28,7 +23,7 @@ kubectl get svc -o wide
 
 TODO: lim inn service output
 
-TODO: Lim inn kibana bilde 
+![kibana](./04_kibana.png)
 
 
 ## Oppgave 5d - Deploye fluentd for logging
