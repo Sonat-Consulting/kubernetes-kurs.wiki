@@ -2,8 +2,6 @@
 
 Denne delen løser vi i plenum. Her kjører vi opp cheatsheet applikasjonen på minikube.
 
-TODO: Legg inn bilde av cheathseet
-
 ## 1. Starte minikube
 ```
 minikube start
