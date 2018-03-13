@@ -65,6 +65,7 @@ Når du skal åpne service frontend i nettleseren din, må du benytte deg av min
 ```
 minikube service frontend
 ```
+![browser](./oppgave3/08_browser.png)
 
 ![service mini](./oppgave3/07_minikube.png)
 
@@ -75,10 +76,6 @@ minikube service frontend --url
 ```
 
 ![url](./oppgave3/10_minikube_url.png)
-
-
-![browser](./oppgave3/08_browser.png)
-
 
 
 **3. Registrer noen meldinger i applikasjonen**
