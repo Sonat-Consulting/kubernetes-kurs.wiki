@@ -16,14 +16,14 @@ TODO: legg inn bilde av søk
 
 *Det er viktig at config ligger **før** aws.yml!*
 
-![variable](./contexts/win/3_ubeconfig-win.PNG)
+![variable](./context/win/3_kubeubeconfig-win.PNG)
 
 **4. Liste ut contexter du har tilgjengelig**
 ```
 kubectl config get-contexts
 ```
 
-![contexts](./contexts/win/4_contexts.PNG)
+![contexts](./context/win/4_contexts.PNG)
 
 
 ## Context opsett på Mac
