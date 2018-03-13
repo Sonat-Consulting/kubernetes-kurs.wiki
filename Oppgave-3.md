@@ -8,7 +8,8 @@ I denne oppgaven skal vi deploye en gjestebok applikasjon på Minikube. Denne ap
 
 Denne applikasjonen består av en enkel php-frontend og en redis backend. Vi skal deploye denne applikasjonen i 2 deler.
 
-![application](./oppgave3/08_browser.png)
+![application](./oppgave3/09_Messages.png)
+
 
 ## Oppgave 3a - Deploye backend
 
