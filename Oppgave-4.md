@@ -16,7 +16,7 @@ Guide for å sette opp context finnes både til Mac og Windows under.
 ```
 kubectl config get-contexts 
 ```
-![contexts](./contexts/4_contexts.PNG)
+![contexts](./oppgave4/02_contexts.png)
 
 For å bruke k8s.skaugeweb.net clusteret
 ```
@@ -68,8 +68,14 @@ Her lister vi ut servis, legg til "-o wide" flagget for å vise all tekst. Dette
 ```
 kubectl get services -o wide
 ```
+![guestbook svc](./oppgave4/08a_service_wide.png)
 
-***Åpne frontend i nettleseren**
+**Åpne frontend i nettleseren**
 Kopier ut urlen til frontend servicen og lim denne inn i nettleseren.
 
+![guestbook gui](./oppgave4/08b_guestbook_gui.png)
+
+**Registrer noen meldinger**
+
+![messages](./oppgave4/09_guestbook_gui_messages.png)
 
