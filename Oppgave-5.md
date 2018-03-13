@@ -5,6 +5,8 @@ I denne delen skal vi sette opp elasticsearch med kibana for logging. Vi skal og
 
 I dette steget skal du editere cloud/02/elk.yml filen. Bla deg ned til StatefulSet definisjonen for elasticsearch, her må du bytte ut alle [dittnamespace] med det du valgte i [Oppgave 4](./Oppgave-4). 
 
+![elk_config](./oppgave5/01_es_config.png)
+
 ```
 value: "elasticsearch-0.elasticsearch.[dittnamespace].svc.cluster.local,elasticsearch-1.elasticsearch.[dittnamespace].svc.cluster.local,elasticsearch-2.elasticsearch.[dittnamespace].svc.cluster.local"
 ```
@@ -14,9 +16,6 @@ value: "elasticsearch-0.elasticsearch.[dittnamespace].svc.cluster.local,elastics
 ```
 value: "elasticsearch-0.elasticsearch.john.svc.cluster.local,elasticsearch-1.elasticsearch.john.svc.cluster.local,elasticsearch-2.elasticsearch.john.svc.cluster.local"
 ```
-
-![elk_config](./oppgave5/01_es_config.png)
-
 
 ## Oppgave 5b - Deploye elk stack
 I dette steget skal du kjøre deployment av et elasticsearch cluster, som bruker StatefulSet typen til kubernetes. Det vil også bli rullet ut et kibana dashboard, der du kan aksese
