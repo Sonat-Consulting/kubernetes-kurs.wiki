@@ -1,6 +1,8 @@
 ## Oppgave 4a - Context
 
-Vi har satt opp et cluster på AWS (Amazon Web Services) for å få tilgang til dette må du laste ned en context fil. Denne finner du her:
+Vi har satt opp et cluster på AWS (Amazon Web Services) for å få tilgang til dette må du laste ned en context fil. Denne finner du her: https://files.skaugeweb.net/
+
+
 
 ## Oppgave 4b - Koble opp mot aws cluster
 I eksempelet under har jeg lagt aws.yml filen i katalogen **/Users/Modulus/.kube.aws**. Du referer til området hvor du har lagret filen når du gjennomfører oppgaven. Stien i --kubeconfig under er bare for å vise et eksempel. Clusteret heter k8s.skaugeweb.net og der knyttet til et domene som er registert på vår aws konto.
@@ -8,7 +10,7 @@ I eksempelet under har jeg lagt aws.yml filen i katalogen **/Users/Modulus/.kube
 ```
 kubectl config get-contexts --kubeconfig=/Users/Modulus/.kube/aws.yml
 ```
-TODO: PUtt bilde her
+![contexts](./contexts/4_contexts.PNG)
 
 For å bruke k8s.skaugeweb.net clusteret
 ```
