@@ -27,19 +27,19 @@ kubectl get nodes
 ## Oppgave 4c - Namespaces
 Før du begynner å løse oppgaver her, må du opprette og aktivere et namespace
 
-**For å opprette namespace**
+**1. Opprette namespace**
 ```
 kubectl create namespace "dittnavn"
 ```
 ![create namespace](./oppgave4/02_namespace_created.png)
 
-**For å aktivere namespace**
+**2. Aktivere namespace**
 ```
 kubectl config set-context k8s.skaugeweb.net --namespace="dittnavn" 
 ```
 ![use namespace](./oppgave4/03_use_namespace.png)
 
-**For å liste context med aktivt namespace**
+**3. Liste context med aktivt namespace**
 ```
 kubectl config get-contexts 
 ```
@@ -57,25 +57,25 @@ TODO: bilder og text
 I denne delen av oppgaven, skal du deploye samme applikasjon som i forrige oppgave. Men vi har lagt på flere instillinger med tanke på cpu og minne begrensninger. Her i denne delen av oppgavene, er også alt av konfigurasjon lagt inn i en enkelt fil.
 
 
-**Deploye gjestebok applikasjonen**
+**1. Deploye gjestebok applikasjonen**
 ```
 kubectl apply -f cloud/01/guestbook.yml
 ```
 ![guestbook apply](./oppgave4/07_guestbook_output.png)
 
-**Liste ut services**
+**2. Liste ut services**
 Her lister vi ut servis, legg til "-o wide" flagget for å vise all tekst. Dette er for å se hele dns navnet på frontend servicen.
 ```
 kubectl get services -o wide
 ```
 ![guestbook svc](./oppgave4/08a_service_wide.png)
 
-**Åpne frontend i nettleseren**
+**3. Åpne frontend i nettleseren**
 Kopier ut urlen til frontend servicen og lim denne inn i nettleseren.
 
 ![guestbook gui](./oppgave4/08b_guestbook_gui.png)
 
-**Registrer noen meldinger**
+**4. Registrer noen meldinger**
 
 ![messages](./oppgave4/09_guestbook_gui_messages.png)
 
@@ -83,7 +83,7 @@ Kopier ut urlen til frontend servicen og lim denne inn i nettleseren.
 
 I denne oppgaven skal dere skalere frontend og backend poddene, dette gjøres via editering av filen "cloud/01/guestbook.yml". Åpne denne i en editor du har tilgjengelig.
 
-**Skalere opp frontend**
+**1. Skalere opp frontend**
 Scroll til du finner Deployment spesifikasjonen for "frontend". Endre replicas fra 1 til 3
 
 ![before scale front](./oppgave4/10_guestbook_before_scaling.png)
@@ -92,7 +92,7 @@ Denne skal nå se slik ut:
 
 ![after scale front](./oppgave4/11_guestbook_after_scaling.png)
 
-**Skalere opp backend**
+**2. Skalere opp backend**
 Scroll til du finner deployment for "redis-slave". Endre replicas fra 1 til 3
 
 ![before scale back](./oppgave4/12_redis_slave_before_scaling.png)
@@ -103,7 +103,7 @@ Denne skal nå se slik ut:
 
 Lagre filen og gjør klar til å kjøre ut oppdateringen.
 
-**Oppdatere replicas**
+**3. Oppdatere replicas**
 
 ```
 kubectl apply -f cloud/01/guestbook.yml
@@ -112,7 +112,7 @@ kubectl apply -f cloud/01/guestbook.yml
 ![apply after](./oppgave4/14_guestbook_scaling_apply.png)
 
 
-**Liste ut deployments og pods etter skalering**
+**4. Liste ut deployments og pods etter skalering**
 
 ```
 kubectl get deployment
@@ -124,7 +124,7 @@ kubectl get pods
 ```
 ![pods](./oppgave4/16_pods_after_scaling.png)
 
-**Logge på en redis pod og liste ut meldinger**
+**5. Logge på en redis pod og liste ut meldinger**
 
 Husk å bytte ut podden i exec kommandoen med en pod du finner i din liste.
 
