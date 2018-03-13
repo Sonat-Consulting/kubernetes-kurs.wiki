@@ -63,7 +63,7 @@ kubectl apply -f cloud/01/guestbook.yml
 ```
 ![guestbook apply](./oppgave4/07_guestbook_output.png)
 
-**Liste ut serivces**
+**Liste ut services**
 Her lister vi ut servis, legg til "-o wide" flagget for å vise all tekst. Dette er for å se hele dns navnet på frontend servicen.
 ```
 kubectl get services -o wide
@@ -78,4 +78,63 @@ Kopier ut urlen til frontend servicen og lim denne inn i nettleseren.
 **Registrer noen meldinger**
 
 ![messages](./oppgave4/09_guestbook_gui_messages.png)
+
+## Oppgave 4g - Skalere frontend og backend
+
+I denne oppgaven skal dere skalere frontend og backend poddene, dette gjøres via editering av filen "cloud/01/guestbook.yml". Åpne denne i en editor du har tilgjengelig.
+
+**Skalere opp frontend**
+Scroll til du finner Deployment spesifikasjonen for "frontend". Endre replicas fra 1 til 3
+
+![before scale front](./oppgave4/10_guestbook_before_scaling.png)
+
+Denne skal nå se slik ut:
+
+![after scale front](./oppgave4/11_guestbook_after_scaling.png)
+
+**Skalere opp backend**
+Scroll til du finner deployment for "redis-slave". Endre replicas fra 1 til 3
+
+![before scale back](./oppgave4/12_redis_save_before_scaling.png)
+
+Denne skal nå se slik ut:
+
+![after scale back](./oppgave4/13_redis_slave_after_scaling.png)
+
+Lagre filen og gjør klar til å kjøre ut oppdateringen.
+
+**Oppdatere replicas**
+
+```
+kubectl apply -f cloud/01/guestbook.yml
+```
+
+![apply after](./oppgave4/14_guestbook_scaling_apply.png)
+
+
+**Liste ut deployments og pods etter skalering**
+
+```
+kubectl get deployment
+```
+![deployments](./oppgave4/15deployment_after_scaling.png)
+
+```
+kubectl get pods
+```
+![pods](./oppgave4/16_pods_after_scaling.png)
+
+**Logge på en redis pod og liste ut meldinger**
+
+Husk å bytte ut podden i exec kommandoen med en pod du finner i din liste.
+
+```
+kubectl get pods
+kubectl exec -it redis-slave-626262626123123-qmr bash
+```
+![redis messages](./oppgave4/17_redis_cli_messages.png)
+
+
+
+
 
