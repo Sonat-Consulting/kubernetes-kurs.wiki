@@ -1,14 +1,15 @@
-I denne delen skal vi sette opp elasticsearch med kibana for logging. Vi skal også sette opp flutend som et daemonSet som plukker opp logger til alle containere og sender dem til elasticsearch clusteret vi skal sette opp. Vi gjenbruker applikasjonen vi deployet i [Oppgave 4](./Oppgave-4)
+I denne delen skal vi sette opp elasticsearch med kibana for logging. Vi skal også sette opp flutend som et daemonSet som plukker opp logger til alle containere og sender dem til elasticsearch clusteret vi skal sette opp. Vi gjenbruker applikasjonen vi deployet i [Oppgave 4](./Oppgave-4), så ikke fjerne oppsett herfra.
 
 
 ## Oppgave 5a - Editere elk.yml
 
-Før du begynner på denne oppgaven, må du editere cloud/elk.yml filen. På linje 52 er det spesifiesert dns navn på alle noder i elasticsearch-klusteret du skal til å sette opp. Her må du legge inn navnet på ditt namespace i [dittnamespace] plassholderen (husk å fjerne brackets []). Dette skal gjøres for elasticsearch-0, elasticsearch-1 og elasticsearch-2, så det kan være du må scrolle litt i editoren din.
+
 
 ![elk_config](./oppgave5/01_es_config.png)
 
 
 ## Oppgave 5b - Deploye elk stack
+I dette steget skal du kjøre deployment av et elasticsearch cluster, som bruker StatefulSet typen til kubernetes. Det vil også bli rullet ut et kibana dashboard, der du kan aksese
 
 ```
 kubectl apply -f cloud/02/elk.yml
@@ -17,16 +18,46 @@ kubectl apply -f cloud/02/elk.yml
 
 ## Oppgave 5c - Liste services
 Se etter kibana, denne servicen skal ha fått en lang public dns fra route53 på aws. Kopier denne ut og lim den inn i nettlesren din
+
+**1. Liste ut services med navn kibana**
 ```
-kubectl get svc -o wide
+kubectl get svc kibana -o wide
 ```
 
-TODO: lim inn service output
+![service kibana](./oppgave5/03_kibana_service.png)
+
+
+**2. Kopier dns navnet og lim dette inn i nettleseren din **
 
 ![kibana](./oppgave5/04_kibana.png)
 
+## Oppgave 5d - Sjekke tilstand på cluster
 
-## Oppgave 5d - Deploye fluentd for logging
+**1. Liste ut podder **
+
+```
+kubectl get pods
+```
+![kibana pods](./oppgave5/06_pods_kibana.png)
+
+**2. Velge en av kibana poddene og logge inn på denne**
+Logge på en av kibana instansene
+
+```
+kubectl exec -it kibana-86fff65cd-ccjsd bash
+```
+
+Så kan du kjøre helse sjekk på clusteret
+
+```
+curl elasticsearch:9200/_cluster/health?pretty
+```
+
+![kibana health](./07_kibana_cluster_health.png)
+
+
+
+## Oppgave 5e - Deploye fluentd for logging
 
 Fluentd er et DaemonSet, dvs alle noder vil få en fluentd pod. Denne tar imot logger fra alle docker containere og vil kunne sende dette til et elasticsearch cluster.
 
@@ -34,9 +65,29 @@ Fluentd er et DaemonSet, dvs alle noder vil få en fluentd pod. Denne tar imot l
 ```
 kubectl apply -f cloud/03/fluentd.yml
 ```
-
-## Oppgave 5e - Sjekke tilstand på cluster
-
-
+![fluentd](./oppgave5/05_fluentd_apply.png)
 
 ## Oppgave 5f - Opprette index pattern
+
+I forrige steg aktiverte vi logging fra alle pods i kubernetes clusteret vårt. I denne delen skal vi opprette et index pattern i kibana. Så vi kan finne logger via kibana.
+
+**1. Liste ut services med navn kibana**
+```
+kubectl get svc kibana -o wide
+```
+
+![kibana svc](./oppgave5/03_kibana_service.png)
+
+**2. Åpne dns i nettleseren din**
+
+![kibana browser](./oppgave5/04_kibana.png)
+
+**3. Trykk på "managment"**
+
+Når fanen åpner seg, trykker du på "Index Patterns"
+
+![kibana man](./oppgave5/08_kibana_man.png)
+
+**4. Trykk på "Index Patterns"**
+
+![kibana index patt](./oppgave5/09_index_pattern)

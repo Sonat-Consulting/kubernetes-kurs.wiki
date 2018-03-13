@@ -147,7 +147,7 @@ kubectl exec -it redis-slave-626262626123123-qmr bash
 
 *For å logge av skriv "exit"*
 
-Du er nå ferdig med oppgave 4
+Du er nå ferdig med oppgave 4. Ikke slette noen av tingene du har opprettet i denne oppgaven, de skal gjenbrukes i [Oppgave 5](./Oppgave-5)
 
 
 
