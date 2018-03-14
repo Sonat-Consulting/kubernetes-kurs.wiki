@@ -18,7 +18,7 @@ value: "elasticsearch-0.elasticsearch.john.svc.cluster.local,elasticsearch-1.ela
 ```
 
 ## Oppgave 5b - Deploye elk stack
-I dette steget skal du kjøre deployment av et elasticsearch cluster, som bruker StatefulSet typen til kubernetes. Det vil også bli rullet ut et kibana dashboard, der du kan aksese
+I dette steget skal du kjøre deployment av et elasticsearch cluster, som bruker StatefulSet typen til kubernetes. Det vil også bli rullet ut et kibana dashboard, der du kan aksessere data som blir lagret til elasticsearch.
 
 ```
 kubectl apply -f cloud/02/elk.yml
