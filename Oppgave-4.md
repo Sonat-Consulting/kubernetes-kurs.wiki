@@ -76,13 +76,15 @@ Husk å bytte ut pod-navnet med det du får på utlistingen fra forrige steg
 kubectl port-forward cheatsheet-6f4bbbf658-6vxlj 5000:80
 ```
 
+![port](./oppgave4/04_aws_port.png)
+
 **3. Åpne localhost:5000 i nettleseren din**
 
 ![browser](./oppgave4/05_localhost.png)
 
 *Trykk ctrl+c når du er ferdig*
 
-![port](./oppgave4/04_aws_port.png)
+
 
 
 ## Oppgave 4f - Deployment av guestbook
