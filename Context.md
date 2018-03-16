@@ -4,7 +4,7 @@ Her skal vi sette opp config for å logge på et cluster som kjører på AWS. I 
 
 **1. Åpne environment variables**
 
-TODO: legg inn bilde av søk
+![env01](./context/win/env_01.PNG)
 
 ![env](./context/win/1_env_menu.PNG)
 
