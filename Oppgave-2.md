@@ -47,7 +47,7 @@ kubectl get services
 Her kopierer du ut navnet på services og skriver følgende:
 
 ```
-minikube service cheetsheet
+minikube service cheatsheet
 ```
 Dette vil åpne nettleseren din og vise cheatsheet applikasjonen på en ip addrese på minikube, som kan nåes fra utsiden av virtualbox.
 
