@@ -52,9 +52,37 @@ kubectl config get-contexts
 
 I denne delen skal du deploye cheatsheet applikasjonen på aws og kjøre port-forwarding til en av poddene som blir opprettet.
 
+```
+ kubectl apply -f cloud\01\cheatsheetDeployment.yml
+```
+
+![deploycheat](./oppgave4/02_aws_cheat.png)
+
 ## Oppgave 4e - Port forwarding
 
-TODO: bilder og text
+**1. Liste ut podder**
+
+```
+kubectl get pods
+```
+
+![pods](./oppgave4/03_aws_pods.png)
+
+**2. Port forwarde**
+
+Husk å bytte ut pod-navnet med det du får på utlistingen fra forrige steg
+
+```
+kubectl port-forward cheatsheet-6f4bbbf658-6vxlj 5000:80
+```
+
+**3. Åpne localhost:5000 i nettleseren din**
+
+![browser](./oppgave4/05_localhost.png)
+
+*Trykk ctrl+c når du er ferdig*
+
+![port](./oppgave4/04_aws_port.png)
 
 
 ## Oppgave 4f - Deployment av guestbook
