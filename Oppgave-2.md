@@ -9,7 +9,7 @@ kubectl delete pod cheatsheet
 
 ## Oppgave 2a
 
-I denne delen skal du rulle ut en deployment av cheatsheet applikasjonen fra [Oppgave 1](./Oppgave-1)
+I denne delen skal du rulle ut en deployment av cheatsheet applikasjonen fra [Oppgave 1](./Oppgave-1,)
 
 **1. Deployment**
 
