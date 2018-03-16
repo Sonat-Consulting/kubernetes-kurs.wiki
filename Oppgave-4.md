@@ -171,6 +171,7 @@ Husk å bytte ut podden i exec kommandoen med en pod du finner i din liste.
 ```
 kubectl get pods
 kubectl exec -it redis-slave-626262626123123-qmr bash
+redis-cli get messages
 ```
 ![redis messages](./oppgave4/17_redis_cli_messages.png)
 
