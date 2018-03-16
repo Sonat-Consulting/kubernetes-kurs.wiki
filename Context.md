@@ -16,7 +16,7 @@ TODO: legg inn bilde av søk
 
 *Det er viktig at config ligger **før** aws.yml!*
 
-![variable](./context/win/3_kubeconfig-win.PNG)
+![variable](./context/win/3_kubeconfig-windows.PNG)
 
 **4. Liste ut det du har tilgjengelig**
 
