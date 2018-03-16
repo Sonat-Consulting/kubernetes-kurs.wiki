@@ -4,7 +4,7 @@ Her skal vi sette opp config for å logge på et cluster som kjører på AWS. I 
 
 **1. Åpne environment variables**
 
-TODO: legg inn bilde av søk
+![env01](./context/win/env_01.PNG)
 
 ![env](./context/win/1_env_menu.PNG)
 
@@ -16,7 +16,7 @@ TODO: legg inn bilde av søk
 
 *Det er viktig at config ligger **før** aws.yml!*
 
-![variable](./context/win/3_kubeconfig-win.PNG)
+![variable](./context/win/3_kubeconfig-windows.PNG)
 
 **4. Liste ut det du har tilgjengelig**
 
