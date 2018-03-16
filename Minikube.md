@@ -5,7 +5,10 @@ Denne oppgaven løser vi i plenum. Her kjører vi opp cheatsheet applikasjonen p
 
 ![02_image](./mini/02_cheat.png)
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 23e1178c705350d19924dc1c9be2d7899f44c318
 ## 1. Starte minikube
 
 ```

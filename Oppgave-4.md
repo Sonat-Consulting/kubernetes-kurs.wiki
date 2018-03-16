@@ -4,7 +4,7 @@ Vi har satt opp et cluster på AWS (Amazon Web Services) for å få tilgang til 
 
 ## Oppgave 4b - Koble opp mot aws cluster
 
-I eksempelet under har jeg lagt aws.yml filen i katalogen **/Users/Modulus/.kube.aws**. Du referer til området hvor du har lagret filen når du gjennomfører oppgaven. Stien i --kubeconfig under er bare for å vise et eksempel. Clusteret heter k8s.skaugeweb.net og der knyttet til et domene som er registert på vår aws konto.
+I eksempelet under har jeg lagt aws.yml filen i katalogen **/Users/Modulus/.kube.aws**. Du referer til området hvor du har lagret filen når du gjennomfører oppgaven. Clusteret heter k8s.skaugeweb.net og der knyttet til et domene som er registert på vår aws konto.
 
 **Legge in miljøvariabel for context**
 Guide for å sette opp context finnes både til Mac og Windows under.
